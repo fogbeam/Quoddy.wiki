@@ -53,59 +53,58 @@ TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 inc
 
 Tasks planned for TPR2:
  * Semantic tags support
- * Incorporate Semantic knowledge-base using [http://incubator.apache.org/jena/ Jena] -- PARTIALLY DONE
+ * Incorporate Semantic knowledge-base using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
  * Semantic query support -- PARTIALLY DONE
  * Integration with workflow engines - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that allows the user to interact with the event -- *PARTIALLY DONE*
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77 Bug #77 - Fix search "omnibox"]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87 Bug #87 - #Hashtags support]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 Bug #68 - add (basic) tagging support]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=89 Bug #89 - Add ability to delete Subscriptions]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=90 Bug #90 - Add ability to disable Subscriptions]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78 Bug #78 - Cleanup "advanced search" page]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=81 Bug #81 - Fix spacing for first result on "advanced search" results page]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=102 Bug #102 -  Add REST apis for retrieving User related information: Lists, Groups, etc.]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=105 Bug #105 - Implement OAuth for REST API calls]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56 Bug #56 - Only allow post to UserGroup if user is a member of the group] 
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=67 Bug #67 - Add CalDAV support for interactive calendar events in User stream]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72 Bug #72 - Private messages ("share with" support?)]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=69 Bug #69 - Implement feature to "star" or "+1" posts]
- * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=82 Bug #82 - Fix the "view user here" page]</strike> -- DONE
- * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=83 Bug #83 - Implement permalinks for stream entries]</strike> -- DONE
- * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=84 Bug #84 - Implement "view user profile" page]</strike> -- DONE
- * <strike>Concept mining / entity extraction support using [http://stanbol.apache.org/ Apache Stanbol]</strike> -- DONE
- * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=104 Bug #104 -  Add REST endpoint for retrieving user list via FOAF]</strike> -- DONE
-
+ * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
+ * [Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87)
+ * [Bug #68 - add (basic) tagging support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 )
+ * [Bug #89 - Add ability to delete Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=89)
+ * [Bug #90 - Add ability to disable Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=90)
+ * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
+ * [Bug #81 - Fix spacing for first result on "advanced search" results page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=81)
+ * [Bug #102 -  Add REST apis for retrieving User related information: Lists, Groups, etc.](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=102)
+ * [Bug #105 - Implement OAuth for REST API calls](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=105)
+ * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
+ * [Bug #67 - Add CalDAV support for interactive calendar events in User stream](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=67)
+ * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
+ * [Bug #69 - Implement feature to "star" or "+1" posts](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=69)
+ * <strike>[Bug #82 - Fix the "view user here" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=82)</strike> -- DONE
+ * <strike>[Bug #83 - Implement permalinks for stream entries](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=83)</strike> -- DONE
+ * <strike>[Bug #84 - Implement "view user profile" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=84)</strike> -- DONE
+ * <strike>Concept mining / entity extraction support using [Apache Stanbol](http://stanbol.apache.org/ )</strike> -- DONE
+ * <strike>[Bug #104 -  Add REST endpoint for retrieving user list via FOAF](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=104)</strike> -- DONE
 
 ### TPR3
 
 Tasks planned for TPR3:
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=42 Bug #42 - Build first cut of Installer module]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=43 Bug #43 - Build first cut of the Admin console]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=71 Bug #71 - Add any necessary integration points for Heceta]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=70 Bug #70 - Neddick integration]
+ * [Bug #42 - Build first cut of Installer module](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=42)
+ * [Bug #43 - Build first cut of the Admin console](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=43)
+ * [Bug #71 - Add any necessary integration points for Heceta](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=71)
+ * [Bug #70 - Neddick integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=70)
  * SSO support
  * Add MySQL support
  * Add Firebird support
  * Add OpenIngres support
  * Add Oracle support
  * Add DB/2 support
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=91 Bug #90 - port backend to a real graph database]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=46 Bug #46 - Add field validation for historical employment entries]
- * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=44 Bug #44 - Clean up handling of multiple Authentication sources]
- * More [http://code.google.com/apis/opensocial/ OpenSocial] support / [http://incubator.apache.org/rave/ Apache Rave] integration
+ * [Bug #90 - port backend to a real graph database](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=91)
+ * [Bug #46 - Add field validation for historical employment entries](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=46)
+ * [Bug #44 - Clean up handling of multiple Authentication sources](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=44)
+ * More [OpenSocial](http://code.google.com/apis/opensocial/ ) support / [Apache Rave](http://incubator.apache.org/rave/) integration
  * Email integration
- * [http://en.wikipedia.org/wiki/XPDL XPDL support]
- * [http://www.w3.org/TR/ws-cdl-10/ WS-CDL support]
+ * [XPDL support](http://en.wikipedia.org/wiki/XPDL)
+ * [WS-CDL support](http://www.w3.org/TR/ws-cdl-10/)
  * Discussion board / forum integration
-  * [http://sioc-project.org/ SIOC integration]
- * [http://www.foaf-project.org/ FOAF integration]
- * Document Management System integration via [http://en.wikipedia.org/wiki/Content_repository_API_for_Java Java Content Repository API], [http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=cmis CMIS] and/or [http://bitworking.org/projects/atom/rfc5023.html AtomPub protocol]
+ * [SIOC integration](http://sioc-project.org/)
+ * [FOAF integration](http://www.foaf-project.org/)
+ * Document Management System integration via [Java Content Repository API](http://en.wikipedia.org/wiki/Content_repository_API_for_Java), [CMIS](http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=cmis) and/or [AtomPub protocol](http://bitworking.org/projects/atom/rfc5023.html)
 
 === Unscheduled ===
 
- * [http://incubator.apache.org/wave/ Apache Wave] integration
- * [http://code.google.com/apis/documents/ Google Docs] integration
- * [http://code.google.com/apis/gdata/ GData integration]
+ * [Apache Wave](http://incubator.apache.org/wave/ ) integration
+ * [Google Docs](http://code.google.com/apis/documents/) integration
+ * [GData integration](http://code.google.com/apis/gdata/ )
  * integration with HRM software
  * Saved Search feature 
- * Support for whatever the [http://www.w3.org/2005/Incubator/federatedsocialweb/ Federated Social Web Working Group] rolls out
+ * Support for whatever the [Federated Social Web Working Group](http://www.w3.org/2005/Incubator/federatedsocialweb/) rolls out
