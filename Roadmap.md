@@ -100,7 +100,7 @@ Tasks planned for TPR3:
  * [FOAF integration](http://www.foaf-project.org/)
  * Document Management System integration via [Java Content Repository API](http://en.wikipedia.org/wiki/Content_repository_API_for_Java), [CMIS](http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=cmis) and/or [AtomPub protocol](http://bitworking.org/projects/atom/rfc5023.html)
 
-=== Unscheduled ===
+### Unscheduled
 
  * [Apache Wave](http://incubator.apache.org/wave/ ) integration
  * [Google Docs](http://code.google.com/apis/documents/) integration
