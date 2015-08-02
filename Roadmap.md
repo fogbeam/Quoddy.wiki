@@ -2,44 +2,46 @@
 
 ## Introduction
 
-For background on the versioning scheme and development process, see: [TBD]
+For background on the versioning scheme and development process, see: [DevelopmentProcess](https://github.com/fogbeam/Fogcutter/wiki/Development-Process)
 
 ## Details
 
 ### TPR1
 
+**current release** 
+
 Tasks completed for TPR1:
   
-  * <strike>http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=74 Bug #74 - Implement access control</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=86 Bug #86 - Add support for indexing and searching on comments]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=93 Bug #93 - Exception when posting to a Group]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=41 Bug #41 - Implement Groups support]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=92 Bug #92 - make the Quoddy logo a clickable link everywhere]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=88 Bug #88 - Add support for RSS Feed Subscriptions]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=85 Bug #85 - Add comments support for all stream entity types]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=79 Bug #79 - Move the "Manage Calendar Feeds" stuff into the Subscriptions Management wizard]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=80 Bug #80 - Fix "Manage Subscriptions" page to support all known subscription types]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=47 Bug #47 - Search]</strike> - *FIXED* 
+  * <strike>[Bug #74 - Implement access control](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=74)</strike> - *FIXED*
+  * <strike>[Bug #86 - Add support for indexing and searching on comments](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=86)</strike> -- *FIXED*
+  * <strike>[Bug #93 - Exception when posting to a Group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=93)</strike> -- *FIXED*
+  * <strike>[Bug #41 - Implement Groups support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=41)</strike> -- *FIXED*
+  * <strike>[Bug #92 - make the Quoddy logo a clickable link everywhere](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=92)</strike> -- *FIXED*
+  * <strike>[Bug #88 - Add support for RSS Feed Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=88)</strike> - *FIXED*
+  * <strike>[Bug #85 - Add comments support for all stream entity types](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=85)</strike> -- *FIXED*
+  * <strike>[Bug #79 - Move the "Manage Calendar Feeds" stuff into the Subscriptions Management wizard](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=79)</strike> -- *FIXED*
+  * <strike>[Bug #80 - Fix "Manage Subscriptions" page to support all known subscription types](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=80)</strike> -- *FIXED*
+  * <strike>[Bug #47 - Search](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=47)</strike> - *FIXED* 
   * Calendar integration:
-   * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=65 Bug #65 - Add iCalendar feed import functionality]</strike> - *FIXED*
-   * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=66 Bug #66 - Support calendar events in user stream]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=60 Bug #60 - Implement user defined "Stream" entities that define what appears in their feed]</strike> -- *FIXED*
-  * <strike>[http://code.google.com/p/quoddy/wiki/UI Radical UI improvements]</strike> -- *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=62 Bug #62 - Lay groundwork for implementing subscriptions for business events / SOA integration]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=75 Bug #75 - Implement "display subscription" functionality]</strike> -- *FIXED*
-  * <strike> [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=73 Bug #73 - Port the "Scheduled Jobs" stuff from Neddick, to Quoddy]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=58 Bug #58 - Implement display of UserLists (display posts from those users)]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=63 Bug #63 - Create a Wizard for "Create New UserList"]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=54 Bug #54 - Don't display "Join This Group" link when User is already a member of the Group]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=59 Bug #59 - Fix display of UserGroups in left sidebar]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=55 Bug #55 - UserGroupController.display does not setup the collections for the left sidebar]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=64 Bug #64 - fix the "get eligible users" query for building UserLists]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=57 Bug #57 - Persist changes to members collection when saving a UserList]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=40 Bug #40 - Implement minimal profiles support]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=45 Bug #45 - Sort employment history records on Profile page]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=49 Bug #49 - Integrated Activity Stream support]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=50 Bug #50 - Support ActivityStreams syndication protocol]</strike> - *FIXED*
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=48 Bug #48 - Activity Stream support]</strike> - *FIXED*
+   * <strike>[Bug #65 - Add iCalendar feed import functionality](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=65)</strike> - *FIXED*
+   * <strike>[Bug #66 - Support calendar events in user stream](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=66)</strike> - *FIXED*
+  * <strike>[Bug #60 - Implement user defined "Stream" entities that define what appears in their feed](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=60)</strike> -- *FIXED*
+  * <strike>[Radical UI improvements](http://code.google.com/p/quoddy/wiki/UI)</strike> -- *FIXED*
+  * <strike>[Bug #62 - Lay groundwork for implementing subscriptions for business events / SOA integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=62)</strike> - *FIXED*
+  * <strike>[Bug #75 - Implement "display subscription" functionality](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=75)</strike> -- *FIXED*
+  * <strike> [Bug #73 - Port the "Scheduled Jobs" stuff from Neddick, to Quoddy](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=73)</strike> - *FIXED*
+  * <strike>[Bug #58 - Implement display of UserLists (display posts from those users)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=58)</strike> - *FIXED*
+  * <strike>[Bug #63 - Create a Wizard for "Create New UserList"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=63)</strike> - *FIXED*
+  * <strike>[Bug #54 - Don't display "Join This Group" link when User is already a member of the Group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=54)</strike> - *FIXED*
+  * <strike>[Bug #59 - Fix display of UserGroups in left sidebar](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=59)</strike> - *FIXED*
+  * <strike>[Bug #55 - UserGroupController.display does not setup the collections for the left sidebar](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=55)</strike> - *FIXED*
+  * <strike>[Bug #64 - fix the "get eligible users" query for building UserLists](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=64)</strike> - *FIXED*
+  * <strike>[Bug #57 - Persist changes to members collection when saving a UserList](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=57 )</strike> - *FIXED*
+  * <strike>[Bug #40 - Implement minimal profiles support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=40)</strike> - *FIXED*
+  * <strike>[Bug #45 - Sort employment history records on Profile page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=45)</strike> - *FIXED*
+  * <strike>[Bug #49 - Integrated Activity Stream support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=49)</strike> - *FIXED*
+  * <strike>[Bug #50 - Support ActivityStreams syndication protocol](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=50)</strike> - *FIXED*
+  * <strike>[Bug #48 - Activity Stream support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=48)</strike> - *FIXED*
   * <strike> Implement basic support for Business Event subscriptions from SOA via Hatteras</strike> -- *DONE*
   * <strike> Implement Activiti User Task subscriptions</strike> -- *DONE* 
 
