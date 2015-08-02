@@ -1,19 +1,16 @@
-#summary Quoddy Development Roadmap
+# Quoddy Development Roadmap
 
-= Introduction =
+## Introduction
 
-For background on the versioning scheme and development process, see: [http://code.google.com/p/fogcutter/wiki/DevelopmentProcess]
+For background on the versioning scheme and development process, see: [TBD]
 
+## Details
 
-= Details =
-
-=== TPR1 ===
-
-*Current Release*
+### TPR1
 
 Tasks completed for TPR1:
   
-  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=74 Bug #74 - Implement access control]</strike> - *FIXED*
+  * <strike>http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=74 Bug #74 - Implement access control</strike> - *FIXED*
   * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=86 Bug #86 - Add support for indexing and searching on comments]</strike> -- *FIXED*
   * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=93 Bug #93 - Exception when posting to a Group]</strike> -- *FIXED*
   * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=41 Bug #41 - Implement Groups support]</strike> -- *FIXED*
@@ -48,7 +45,7 @@ Tasks completed for TPR1:
 
 TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  https://github.com/fogbeam/Quoddy/releases/tag/v0.0.0-tpr1
 
-=== TPR2 ===
+### TPR2
 
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
@@ -77,7 +74,7 @@ Tasks planned for TPR2:
  * <strike>[http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=104 Bug #104 -  Add REST endpoint for retrieving user list via FOAF]</strike> -- DONE
 
 
-=== TPR3  ===
+### TPR3
 
 Tasks planned for TPR3:
  * [http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=42 Bug #42 - Build first cut of Installer module]
