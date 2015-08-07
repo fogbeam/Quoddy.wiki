@@ -73,6 +73,8 @@ Tasks planned for TPR2:
  * <strike>Concept mining / entity extraction support using [Apache Stanbol](http://stanbol.apache.org/ )</strike> -- DONE
  * <strike>[Bug #104 -  Add REST endpoint for retrieving user list via FOAF](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=104)</strike> -- DONE
 
+TPR4 is tenatively scheduled for release in October 2015.  
+
 ### TPR3
 
 Tasks planned for TPR3:
@@ -93,6 +95,7 @@ Tasks planned for TPR3:
  * Add OpenIngres support
  * Add Oracle support
  * Add DB/2 support
+ * Remove the hard dependency on JBoss Messaging
  * [Bug #90 - port backend to a real graph database](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=91)
  * [Bug #46 - Add field validation for historical employment entries](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=46)
  * [Bug #44 - Clean up handling of multiple Authentication sources](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=44)
