@@ -57,6 +57,7 @@ Tasks planned for TPR2:
  * [Bug #107 - Semantic query support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=107) -- PARTIALLY DONE
  * [Bug #109 - Integration with workflow engines](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=109) - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that allows the user to interact with the event -- *PARTIALLY DONE*
 * [Bug #110 - Apache OpenMeetings integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=110) -- *PARTIALLY DONE*
+* [Bug #111 - Apache Zeppelin integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=111)
  * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
  * [Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87)
  * [Bug #68 - add (basic) tagging support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 )
