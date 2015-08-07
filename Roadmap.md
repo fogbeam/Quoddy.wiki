@@ -59,14 +59,10 @@ Tasks planned for TPR2:
  * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
  * [Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87)
  * [Bug #68 - add (basic) tagging support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 )
- * [Bug #89 - Add ability to delete Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=89)
- * [Bug #90 - Add ability to disable Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=90)
  * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
  * [Bug #81 - Fix spacing for first result on "advanced search" results page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=81)
  * [Bug #102 -  Add REST apis for retrieving User related information: Lists, Groups, etc.](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=102)
- * [Bug #105 - Implement OAuth for REST API calls](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=105)
  * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
- * [Bug #67 - Add CalDAV support for interactive calendar events in User stream](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=67)
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
  * [Bug #69 - Implement feature to "star" or "+1" posts](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=69)
  * <strike>[Bug #82 - Fix the "view user here" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=82)</strike> -- DONE
@@ -82,7 +78,14 @@ Tasks planned for TPR3:
  * [Bug #43 - Build first cut of the Admin console](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=43)
  * [Bug #71 - Add any necessary integration points for Heceta](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=71)
  * [Bug #70 - Neddick integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=70)
+ * [Bug #105 - Implement OAuth for REST API calls](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=105)
+ * [Bug #67 - Add CalDAV support for interactive calendar events in User stream](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=67)
+ * [Bug #89 - Add ability to delete Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=89)
+ * [Bug #90 - Add ability to disable Subscriptions](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=90)
  * SSO support
+
+### TPR4
+
  * Add MySQL support
  * Add Firebird support
  * Add OpenIngres support
