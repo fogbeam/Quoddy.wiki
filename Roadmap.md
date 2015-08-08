@@ -52,16 +52,18 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
+
+ * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
+ * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
+ * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
+ * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
+ * [Bug #81 - Fix spacing for first result on "advanced search" results page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=81)
+
  * [Bug #68 - add (basic) tagging support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 )
  * [Bug #112 - SSO support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=112)
  * [Bug #69 - Implement feature to "star" or "+1" posts](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=69)
  * [Bug #111 - Apache Zeppelin integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=111)
- * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
- * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
- * [Bug #81 - Fix spacing for first result on "advanced search" results page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=81)
  * [Bug #102 -  Add REST apis for retrieving User related information: Lists, Groups, etc.](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=102)
- * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
- * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
  * [Bug #106 - Semantic tags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=106)
  * [Bug #110 - Apache OpenMeetings integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=110) --  *PARTIALLY DONE*
  * [Bug #108 - Incorporate Semantic knowledge-base](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=108) using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
