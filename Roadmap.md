@@ -52,14 +52,8 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
- * [Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87)
  * [Bug #68 - add (basic) tagging support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=68 )
- * [Bug #106 - Semantic tags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=106)
- * [Bug #108 - Incorporate Semantic knowledge-base](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=108) using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
- * [Bug #107 - Semantic query support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=107) -- PARTIALLY DONE
- * [Bug #109 - Integration with workflow engines](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=109) - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that  allows the user to interact with the event -- *PARTIALLY DONE*
  * [Bug #112 - SSO support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=112)
- * [Bug #110 - Apache OpenMeetings integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=110) --  *PARTIALLY DONE*
  * [Bug #69 - Implement feature to "star" or "+1" posts](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=69)
  * [Bug #111 - Apache Zeppelin integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=111)
  * [Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)
@@ -68,6 +62,12 @@ Tasks planned for TPR2:
  * [Bug #102 -  Add REST apis for retrieving User related information: Lists, Groups, etc.](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=102)
  * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
+ * [Bug #106 - Semantic tags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=106)
+ * [Bug #110 - Apache OpenMeetings integration](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=110) --  *PARTIALLY DONE*
+ * [Bug #108 - Incorporate Semantic knowledge-base](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=108) using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
+ * [Bug #107 - Semantic query support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=107) -- PARTIALLY DONE
+ * [Bug #109 - Integration with workflow engines](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=109) - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that  allows the user to interact with the event -- *PARTIALLY DONE*
+ * [Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87) -- DONE (basic implementation, see bug for details)
  * <strike>[Bug #82 - Fix the "view user here" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=82)</strike> -- DONE
  * <strike>[Bug #83 - Implement permalinks for stream entries](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=83)</strike> -- DONE
  * <strike>[Bug #84 - Implement "view user profile" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=84)</strike> -- DONE
