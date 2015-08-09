@@ -54,6 +54,7 @@ TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 inc
 Tasks planned for TPR2:
  * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
  * [Bug #118 - Posts to UserGroups don't render the same as the home stream view](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=118)
+ * [Bug #119 - Improve UserGroup discovery](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=119)
  * [Bug #117 - Posts to UserGroups don't get enhanced by Stanbol](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=117)
  * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
