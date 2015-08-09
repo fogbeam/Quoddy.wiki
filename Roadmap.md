@@ -52,7 +52,7 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
- * [Bug #114 - Exception when running a search against "Everything" and it matches at least one User object](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=114)
+ * [Bug #115 - User objects do not render in search results due to missing template](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=115)
  * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
  * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
@@ -67,6 +67,7 @@ Tasks planned for TPR2:
  * [Bug #108 - Incorporate Semantic knowledge-base](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=108) using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
  * [Bug #107 - Semantic query support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=107) -- PARTIALLY DONE
  * [Bug #109 - Integration with workflow engines](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=109) - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that  allows the user to interact with the event -- *PARTIALLY DONE*
+ * <strike>[Bug #114 - Exception when running a search against "Everything" and it matches at least one User object](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=114)</strike> -- FIXED
  * <strike>[Bug #77 - Fix search "omnibox"](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=77)</srike> -- DONE
  * <strike>[Bug #87 - #Hashtags support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=87)</strike> -- DONE (basic implementation, see bug for details)
  * <strike>[Bug #82 - Fix the "view user here" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=82)</strike> -- DONE
