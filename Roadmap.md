@@ -52,7 +52,8 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
- * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
+
+ * [Bug #120 -  Posts to Usergroup are not shown in active Stream, even when then UserGroup is attached to the Stream](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=120)
  * [Bug #118 - Posts to UserGroups don't render the same as the home stream view](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=118)
  * [Bug #119 - Improve UserGroup discovery](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=119)
  * [Bug #117 - Posts to UserGroups don't get enhanced by Stanbol](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=117)
@@ -69,6 +70,7 @@ Tasks planned for TPR2:
  * [Bug #108 - Incorporate Semantic knowledge-base](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=108) using [Jena](http://incubator.apache.org/jena/ ) -- PARTIALLY DONE
  * [Bug #107 - Semantic query support](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=107) -- PARTIALLY DONE
  * [Bug #109 - Integration with workflow engines](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=109) - surface events requiring interaction in the user's event stream and provide custom rendering of a widget that  allows the user to interact with the event -- *PARTIALLY DONE*
+ * <strike>[Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56)</strike> -- FIXED 
  * <strike>[Bug #116 - Post to UserGroup throws an Exception](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=116)</strike> -- FIXED
  * <strike>[Bug #115 - User objects do not render in search results due to missing template](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=115)</strike> -- FIXED
  * <strike>[Bug #114 - Exception when running a search against "Everything" and it matches at least one User object](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=114)</strike> -- FIXED
