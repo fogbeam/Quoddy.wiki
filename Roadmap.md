@@ -52,7 +52,7 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
-* [Bug #114 - Exception when running a search against "Everything" and it matches at least one User object](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=114)
+ * [Bug #114 - Exception when running a search against "Everything" and it matches at least one User object](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=114)
  * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
  * [Bug #56 - Only allow post to UserGroup if user is a member of the group](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=56) 
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
