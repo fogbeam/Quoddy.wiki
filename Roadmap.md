@@ -55,6 +55,7 @@ Tasks planned for TPR2:
 
  * [Bug #118 - Posts to UserGroups don't render the same as the home stream view](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=118)
  * [Bug #119 - Improve UserGroup discovery](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=119)
+ * [Bug #121 - Posts to group should be identified as such, when rendered in main stream (or elsewhere)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=121)
  * [Bug #117 - Posts to UserGroups don't get enhanced by Stanbol](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=117)
  * [Bug #78 - Cleanup "advanced search" page](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=78)
  * [Bug #72 - Private messages ("share with" support?)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=72)
