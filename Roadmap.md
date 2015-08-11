@@ -52,7 +52,7 @@ TPR 1 is "code complete" and is officially released as of 8-25-2013.  See:  http
 TPR 2 is the next pending release of Quoddy.  Tasks current planned for TPR2 include:
 
 Tasks planned for TPR2:
-
+ * [Bug #122 - Subsciptions list not being populated for the Stream management wizard](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=122)
  * [Bug #119 - Improve UserGroup discovery](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=119)
  * [Bug #121 - Posts to group should be identified as such, when rendered in main stream (or elsewhere)](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=121)
  * [Bug #117 - Posts to UserGroups don't get enhanced by Stanbol](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=117)
