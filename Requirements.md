@@ -18,3 +18,41 @@ Quoddy will have a number of facets and aspects in which it differs from consume
 In addition Quoddy will also include features which are commonly found in consumer social networks, where those features are generally useful and/or can be tailored to provide specific benefit in an organizational / enterprise setting.
 
 * TBD
+
+# Detailed Requirements
+
+## Feed / Stream Definitions 
+
+* TBD
+
+## Subscriptions
+
+* TBD
+
+## Integrations
+
+* TBD
+
+## UserGroups
+
+* TBD
+
+## UserLists
+
+* TBD
+
+## Friends
+
+* TBD
+
+## Semantic Web
+
+* TBD
+
+## Search
+
+* TBD
+
+## Security / Authentication / Access Control
+
+* TBD
