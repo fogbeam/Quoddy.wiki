@@ -23,7 +23,7 @@ In addition Quoddy will also include features which are commonly found in consum
 
 ## Feed / Stream Definitions 
 
-* TBD
+See discussion in [StreamDefinitions_Discuss](https://github.com/fogbeam/Quoddy/wiki/StreamDefinitions_Discuss)
 
 ## Subscriptions
 
