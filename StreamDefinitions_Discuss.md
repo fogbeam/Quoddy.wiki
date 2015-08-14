@@ -10,4 +10,8 @@ Looking back, I think that at one point, the idea was that the "Default" stream 
 * Auto add each new group membership to the "groups to include" list for that User's default StreamDefinition.
 * change the query so that we simply dereference group memberships for the User so we can include posts to any group they are a member of, regardless of when they joined.  This has the disadvantage of requiring that we special-case handling the default stream, since we very explicitly would *not* want to do that for any other stream.  We *could* add a property on the StreamDefinition class, called "includeEverything" or "isDefaultStream" or something, and toggle the query based on that.  
 
-More to come...
+8-13-2015
+
+Thinking about this some more, the "Default" stream definitely should "include everything".  The idea is, the system should be maximally useful without the user needing to "do stuff", like re-configuring their stream definition(s).  The real question is just "what's the best way to implement this?"  We don't want to make too many assumptions for the default stream that interfere with the processing of the more detailed streams, but we also don't want too many special cases.
+
+
