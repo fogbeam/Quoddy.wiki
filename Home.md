@@ -1,4 +1,4 @@
-[Issue Tracker](https://github.com/fogbeam/Quoddy/wiki/IssueTracker)
+[Issue Tracker](https://github.com/fogbeam/Quoddy/wiki/Issue-Tracker)
 
 [Roadmap](https://github.com/fogbeam/Quoddy/wiki/Roadmap)
 
