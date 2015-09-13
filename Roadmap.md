@@ -85,7 +85,7 @@ Tasks planned for TPR2:
  * <strike>Concept mining / entity extraction support using [Apache Stanbol](http://stanbol.apache.org/ )</strike> -- DONE
  * <strike>[Bug #104 -  Add REST endpoint for retrieving user list via FOAF](http://dev.fogbeam.org/bugzilla/show_bug.cgi?id=104)</strike> -- DONE
 
-TPR4 is tenatively scheduled for release in October 2015.  
+TPR2 is tenatively scheduled for release in October 2015.  
 
 ### TPR3
 
